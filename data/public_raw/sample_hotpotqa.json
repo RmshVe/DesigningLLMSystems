@@ -1,0 +1,602 @@
+[
+  {
+    "_id": "sample_hotpot_1",
+    "question": "Which supporting facts are needed to answer engineering education query 1?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_2",
+    "question": "Which supporting facts are needed to answer engineering education query 2?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_3",
+    "question": "Which supporting facts are needed to answer engineering education query 3?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_4",
+    "question": "Which supporting facts are needed to answer engineering education query 4?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_5",
+    "question": "Which supporting facts are needed to answer engineering education query 5?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_6",
+    "question": "Which supporting facts are needed to answer engineering education query 6?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_7",
+    "question": "Which supporting facts are needed to answer engineering education query 7?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_8",
+    "question": "Which supporting facts are needed to answer engineering education query 8?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_9",
+    "question": "Which supporting facts are needed to answer engineering education query 9?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_10",
+    "question": "Which supporting facts are needed to answer engineering education query 10?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_11",
+    "question": "Which supporting facts are needed to answer engineering education query 11?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_12",
+    "question": "Which supporting facts are needed to answer engineering education query 12?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_13",
+    "question": "Which supporting facts are needed to answer engineering education query 13?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_14",
+    "question": "Which supporting facts are needed to answer engineering education query 14?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_15",
+    "question": "Which supporting facts are needed to answer engineering education query 15?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_16",
+    "question": "Which supporting facts are needed to answer engineering education query 16?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_17",
+    "question": "Which supporting facts are needed to answer engineering education query 17?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_18",
+    "question": "Which supporting facts are needed to answer engineering education query 18?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_19",
+    "question": "Which supporting facts are needed to answer engineering education query 19?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  },
+  {
+    "_id": "sample_hotpot_20",
+    "question": "Which supporting facts are needed to answer engineering education query 20?",
+    "answer": "supporting fact answer",
+    "context": [
+      [
+        "DocA",
+        [
+          "Sentence one.",
+          "Sentence two."
+        ]
+      ],
+      [
+        "DocB",
+        [
+          "Sentence three."
+        ]
+      ]
+    ],
+    "supporting_facts": [
+      [
+        "DocA",
+        0
+      ],
+      [
+        "DocB",
+        0
+      ]
+    ]
+  }
+]

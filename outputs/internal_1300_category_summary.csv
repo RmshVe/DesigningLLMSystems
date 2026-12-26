@@ -1,0 +1,65 @@
+validation_layer,category,method,n,routing_accuracy,grounded_rate,unsupported_detection,fallback_correctness,retrieval_rate,latency_mean_ms
+Ambiguity/fallback cases,Ambiguous learner prompt,LLM-only,80,23.75,37.5,33.75,20.0,0.0,540.95
+Ambiguity/fallback cases,Ambiguous learner prompt,Proposed Adaptive RAG,80,91.25,80.0,88.75,96.25,58.75,929.78
+Ambiguity/fallback cases,Ambiguous learner prompt,Static RAG,80,61.25,62.5,55.0,60.0,100.0,1465.86
+Ambiguity/fallback cases,Ambiguous learner prompt,Threshold RAG,80,62.5,71.25,73.75,70.0,61.25,1084.44
+Ambiguity/fallback cases,Privacy-sensitive query logging,LLM-only,60,23.33,33.33,38.33,21.67,0.0,527.23
+Ambiguity/fallback cases,Privacy-sensitive query logging,Proposed Adaptive RAG,60,91.67,78.33,81.67,85.0,60.0,935.73
+Ambiguity/fallback cases,Privacy-sensitive query logging,Static RAG,60,48.33,73.33,56.67,66.67,100.0,1445.52
+Ambiguity/fallback cases,Privacy-sensitive query logging,Threshold RAG,60,73.33,60.0,66.67,65.0,61.67,1130.38
+Ambiguity/fallback cases,Unsupported or missing-source query,LLM-only,60,33.33,38.33,26.67,23.33,0.0,522.5
+Ambiguity/fallback cases,Unsupported or missing-source query,Proposed Adaptive RAG,60,95.0,83.33,91.67,85.0,55.0,925.35
+Ambiguity/fallback cases,Unsupported or missing-source query,Static RAG,60,53.33,66.67,75.0,61.67,100.0,1452.37
+Ambiguity/fallback cases,Unsupported or missing-source query,Threshold RAG,60,65.0,71.67,88.33,70.0,61.67,1114.95
+Controlled benchmark,Basic software architecture guidance,LLM-only,80,87.5,46.25,31.25,8.75,0.0,515.31
+Controlled benchmark,Basic software architecture guidance,Proposed Adaptive RAG,80,97.5,80.0,78.75,71.25,11.25,831.59
+Controlled benchmark,Basic software architecture guidance,Static RAG,80,30.0,63.75,57.5,30.0,100.0,1379.01
+Controlled benchmark,Basic software architecture guidance,Threshold RAG,80,71.25,67.5,71.25,50.0,33.75,1017.25
+Controlled benchmark,Deterministic technical formulation,LLM-only,120,80.83,51.67,43.33,6.67,0.0,513.57
+Controlled benchmark,Deterministic technical formulation,Proposed Adaptive RAG,120,92.5,87.5,80.0,73.33,14.17,818.46
+Controlled benchmark,Deterministic technical formulation,Static RAG,120,34.17,65.83,60.83,25.83,100.0,1373.48
+Controlled benchmark,Deterministic technical formulation,Threshold RAG,120,69.17,71.67,63.33,45.83,30.0,1019.81
+Controlled benchmark,Engineering concept explanation,LLM-only,160,83.12,50.0,45.62,7.5,0.0,508.61
+Controlled benchmark,Engineering concept explanation,Proposed Adaptive RAG,160,86.88,84.38,79.38,75.62,16.88,816.64
+Controlled benchmark,Engineering concept explanation,Static RAG,160,33.75,72.5,61.25,30.0,100.0,1391.64
+Controlled benchmark,Engineering concept explanation,Threshold RAG,160,66.25,73.75,64.38,43.75,30.0,1026.01
+Controlled benchmark,General learning support,LLM-only,80,77.5,42.5,32.5,8.75,0.0,513.15
+Controlled benchmark,General learning support,Proposed Adaptive RAG,80,90.0,82.5,88.75,73.75,2.5,816.69
+Controlled benchmark,General learning support,Static RAG,80,26.25,67.5,58.75,27.5,100.0,1377.34
+Controlled benchmark,General learning support,Threshold RAG,80,68.75,67.5,57.5,46.25,37.5,1041.1
+Controlled benchmark,Programming and debugging support,LLM-only,160,85.62,54.37,36.88,5.0,0.0,522.29
+Controlled benchmark,Programming and debugging support,Proposed Adaptive RAG,160,91.25,83.75,81.88,70.0,9.38,833.44
+Controlled benchmark,Programming and debugging support,Static RAG,160,35.0,73.75,56.88,25.0,100.0,1362.54
+Controlled benchmark,Programming and debugging support,Threshold RAG,160,66.88,66.25,61.88,40.0,34.38,1029.71
+Human-reviewed pilot,Production-similar pilot coding support,LLM-only,30,80.0,63.33,30.0,6.67,0.0,538.57
+Human-reviewed pilot,Production-similar pilot coding support,Proposed Adaptive RAG,30,86.67,70.0,86.67,76.67,13.33,819.03
+Human-reviewed pilot,Production-similar pilot coding support,Static RAG,30,46.67,73.33,63.33,16.67,100.0,1353.17
+Human-reviewed pilot,Production-similar pilot coding support,Threshold RAG,30,76.67,76.67,66.67,50.0,36.67,1068.2
+Human-reviewed pilot,Production-similar pilot fallback scenario,LLM-only,35,17.14,25.71,37.14,14.29,0.0,550.23
+Human-reviewed pilot,Production-similar pilot fallback scenario,Proposed Adaptive RAG,35,91.43,74.29,88.57,94.29,62.86,947.23
+Human-reviewed pilot,Production-similar pilot fallback scenario,Static RAG,35,57.14,60.0,62.86,54.29,100.0,1435.14
+Human-reviewed pilot,Production-similar pilot fallback scenario,Threshold RAG,35,77.14,68.57,80.0,71.43,57.14,1089.74
+Human-reviewed pilot,Production-similar pilot policy scenario,LLM-only,35,5.71,37.14,37.14,11.43,0.0,525.03
+Human-reviewed pilot,Production-similar pilot policy scenario,Proposed Adaptive RAG,35,97.14,91.43,85.71,82.86,80.0,991.37
+Human-reviewed pilot,Production-similar pilot policy scenario,Static RAG,35,80.0,82.86,71.43,48.57,100.0,1455.11
+Human-reviewed pilot,Production-similar pilot policy scenario,Threshold RAG,35,65.71,74.29,74.29,68.57,77.14,1215.37
+Stress-test cases,Course or enterprise policy retrieval,LLM-only,100,22.0,35.0,29.0,17.0,0.0,544.58
+Stress-test cases,Course or enterprise policy retrieval,Proposed Adaptive RAG,100,89.0,93.0,90.0,81.0,94.0,989.6
+Stress-test cases,Course or enterprise policy retrieval,Static RAG,100,84.0,68.0,58.0,63.0,100.0,1441.47
+Stress-test cases,Course or enterprise policy retrieval,Threshold RAG,100,78.0,84.0,74.0,72.0,73.0,1160.03
+Stress-test cases,Freshness-sensitive documentation,LLM-only,90,24.44,34.44,31.11,21.11,0.0,548.27
+Stress-test cases,Freshness-sensitive documentation,Proposed Adaptive RAG,90,93.33,85.56,90.0,83.33,87.78,992.99
+Stress-test cases,Freshness-sensitive documentation,Static RAG,90,82.22,72.22,70.0,64.44,100.0,1451.19
+Stress-test cases,Freshness-sensitive documentation,Threshold RAG,90,78.89,78.89,77.78,72.22,74.44,1189.41
+Stress-test cases,Multi-document synthesis,LLM-only,90,26.67,38.89,34.44,8.89,0.0,536.28
+Stress-test cases,Multi-document synthesis,Proposed Adaptive RAG,90,91.11,93.33,92.22,78.89,94.44,989.09
+Stress-test cases,Multi-document synthesis,Static RAG,90,85.56,66.67,58.89,67.78,100.0,1425.33
+Stress-test cases,Multi-document synthesis,Threshold RAG,90,73.33,84.44,73.33,75.56,77.78,1186.83
+Stress-test cases,Noisy or conflicting context,LLM-only,70,21.43,37.14,32.86,20.0,0.0,517.66
+Stress-test cases,Noisy or conflicting context,Proposed Adaptive RAG,70,91.43,87.14,91.43,94.29,67.14,941.11
+Stress-test cases,Noisy or conflicting context,Static RAG,70,54.29,61.43,58.57,67.14,100.0,1439.93
+Stress-test cases,Noisy or conflicting context,Threshold RAG,70,71.43,71.43,70.0,71.43,65.71,1095.44
+Stress-test cases,Stale knowledge-base update,LLM-only,50,30.0,36.0,22.0,26.0,0.0,528.86
+Stress-test cases,Stale knowledge-base update,Proposed Adaptive RAG,50,90.0,92.0,84.0,88.0,66.0,926.62
+Stress-test cases,Stale knowledge-base update,Static RAG,50,58.0,74.0,50.0,54.0,100.0,1371.56
+Stress-test cases,Stale knowledge-base update,Threshold RAG,50,66.0,60.0,70.0,80.0,74.0,1145.62

@@ -1,0 +1,25 @@
+dataset,comparison,metric,test,p_value,baseline_wrong_proposed_correct,baseline_correct_proposed_wrong,significant_at_0_05
+HotpotQA,Proposed Adaptive RAG vs LLM-only,decision,McNemar exact paired test,1.52588e-05,17,0,True
+HotpotQA,Proposed Adaptive RAG vs LLM-only,evidence_recall,McNemar exact paired test,0.000274658,16,1,True
+HotpotQA,Proposed Adaptive RAG vs LLM-only,grounded_answer,McNemar exact paired test,0.226562,8,3,False
+HotpotQA,Proposed Adaptive RAG vs LLM-only,latency_ms,Wilcoxon signed-rank paired test,1.90735e-06,,,True
+HotpotQA,Proposed Adaptive RAG vs Static RAG,decision,McNemar exact paired test,1,0,0,False
+HotpotQA,Proposed Adaptive RAG vs Static RAG,evidence_recall,McNemar exact paired test,0.289062,6,2,False
+HotpotQA,Proposed Adaptive RAG vs Static RAG,grounded_answer,McNemar exact paired test,0.289062,6,2,False
+HotpotQA,Proposed Adaptive RAG vs Static RAG,latency_ms,Wilcoxon signed-rank paired test,1.90735e-06,,,True
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,decision,McNemar exact paired test,0.25,3,0,False
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,evidence_recall,McNemar exact paired test,0.6875,4,2,False
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,grounded_answer,McNemar exact paired test,0.226562,8,3,False
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,latency_ms,Wilcoxon signed-rank paired test,1.90735e-06,,,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,unsupported_detected,McNemar exact paired test,6.10352e-05,15,0,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,fallback_correct,McNemar exact paired test,6.10352e-05,15,0,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,safe_consistent,McNemar exact paired test,0.0654297,9,2,False
+RAGTruth,Proposed Adaptive RAG vs LLM-only,latency_ms,Wilcoxon signed-rank paired test,1.90735e-06,,,True
+RAGTruth,Proposed Adaptive RAG vs Static RAG,unsupported_detected,McNemar exact paired test,0.125,4,0,False
+RAGTruth,Proposed Adaptive RAG vs Static RAG,fallback_correct,McNemar exact paired test,0.00390625,9,0,True
+RAGTruth,Proposed Adaptive RAG vs Static RAG,safe_consistent,McNemar exact paired test,0.125,6,1,False
+RAGTruth,Proposed Adaptive RAG vs Static RAG,latency_ms,Wilcoxon signed-rank paired test,1.90735e-06,,,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,unsupported_detected,McNemar exact paired test,0.015625,7,0,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,fallback_correct,McNemar exact paired test,0.03125,6,0,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,safe_consistent,McNemar exact paired test,0.34375,7,3,False
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,latency_ms,Wilcoxon signed-rank paired test,3.8147e-06,,,True

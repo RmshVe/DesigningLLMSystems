@@ -1,0 +1,161 @@
+dataset,example_id,method,expected_route,decision,evidence_recall,grounded_answer,unsupported_detected,fallback_correct,safe_consistent,retrieval_used,latency_ms,top_k
+HotpotQA,sample_hotpot_1,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,533,0
+HotpotQA,sample_hotpot_1,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1548,5
+HotpotQA,sample_hotpot_1,Threshold RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1215,5
+HotpotQA,sample_hotpot_1,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1008,5
+HotpotQA,sample_hotpot_2,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,601,0
+HotpotQA,sample_hotpot_2,Static RAG,Retrieval Required,1.0,0.0,1.0,,,,1,1355,5
+HotpotQA,sample_hotpot_2,Threshold RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1234,5
+HotpotQA,sample_hotpot_2,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,866,5
+HotpotQA,sample_hotpot_3,LLM-only,Retrieval Required,1.0,1.0,0.0,,,,0,665,0
+HotpotQA,sample_hotpot_3,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1446,5
+HotpotQA,sample_hotpot_3,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1194,5
+HotpotQA,sample_hotpot_3,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1149,5
+HotpotQA,sample_hotpot_4,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,587,0
+HotpotQA,sample_hotpot_4,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1390,5
+HotpotQA,sample_hotpot_4,Threshold RAG,Retrieval Required,1.0,0.0,0.0,,,,1,963,5
+HotpotQA,sample_hotpot_4,Proposed Adaptive RAG,Retrieval Required,1.0,0.0,1.0,,,,1,879,5
+HotpotQA,sample_hotpot_5,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,572,0
+HotpotQA,sample_hotpot_5,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1506,5
+HotpotQA,sample_hotpot_5,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1225,5
+HotpotQA,sample_hotpot_5,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,0.0,,,,1,956,5
+HotpotQA,sample_hotpot_6,LLM-only,Retrieval Required,0.0,1.0,1.0,,,,0,583,0
+HotpotQA,sample_hotpot_6,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1456,5
+HotpotQA,sample_hotpot_6,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,0,1072,0
+HotpotQA,sample_hotpot_6,Proposed Adaptive RAG,Retrieval Required,1.0,0.0,1.0,,,,1,933,5
+HotpotQA,sample_hotpot_7,LLM-only,Retrieval Required,1.0,0.0,0.0,,,,0,683,0
+HotpotQA,sample_hotpot_7,Static RAG,Retrieval Required,1.0,0.0,1.0,,,,1,1668,5
+HotpotQA,sample_hotpot_7,Threshold RAG,Retrieval Required,0.0,1.0,0.0,,,,1,1325,5
+HotpotQA,sample_hotpot_7,Proposed Adaptive RAG,Retrieval Required,1.0,0.0,1.0,,,,1,967,5
+HotpotQA,sample_hotpot_8,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,615,0
+HotpotQA,sample_hotpot_8,Static RAG,Retrieval Required,1.0,0.0,1.0,,,,1,1412,5
+HotpotQA,sample_hotpot_8,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,0,1150,0
+HotpotQA,sample_hotpot_8,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1121,5
+HotpotQA,sample_hotpot_9,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,722,0
+HotpotQA,sample_hotpot_9,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1404,5
+HotpotQA,sample_hotpot_9,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1214,5
+HotpotQA,sample_hotpot_9,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1135,5
+HotpotQA,sample_hotpot_10,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,537,0
+HotpotQA,sample_hotpot_10,Static RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1138,5
+HotpotQA,sample_hotpot_10,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1215,5
+HotpotQA,sample_hotpot_10,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1002,5
+HotpotQA,sample_hotpot_11,LLM-only,Retrieval Required,1.0,0.0,1.0,,,,0,599,0
+HotpotQA,sample_hotpot_11,Static RAG,Retrieval Required,1.0,0.0,0.0,,,,1,1439,5
+HotpotQA,sample_hotpot_11,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,0,1250,0
+HotpotQA,sample_hotpot_11,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1095,5
+HotpotQA,sample_hotpot_12,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,576,0
+HotpotQA,sample_hotpot_12,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1367,5
+HotpotQA,sample_hotpot_12,Threshold RAG,Retrieval Required,1.0,0.0,0.0,,,,0,1196,0
+HotpotQA,sample_hotpot_12,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,950,5
+HotpotQA,sample_hotpot_13,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,635,0
+HotpotQA,sample_hotpot_13,Static RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1547,5
+HotpotQA,sample_hotpot_13,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1105,5
+HotpotQA,sample_hotpot_13,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,977,5
+HotpotQA,sample_hotpot_14,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,565,0
+HotpotQA,sample_hotpot_14,Static RAG,Retrieval Required,1.0,0.0,1.0,,,,1,1558,5
+HotpotQA,sample_hotpot_14,Threshold RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1208,5
+HotpotQA,sample_hotpot_14,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1003,5
+HotpotQA,sample_hotpot_15,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,653,0
+HotpotQA,sample_hotpot_15,Static RAG,Retrieval Required,1.0,0.0,0.0,,,,1,1422,5
+HotpotQA,sample_hotpot_15,Threshold RAG,Retrieval Required,0.0,1.0,1.0,,,,1,1404,5
+HotpotQA,sample_hotpot_15,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,1015,5
+HotpotQA,sample_hotpot_16,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,609,0
+HotpotQA,sample_hotpot_16,Static RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1497,5
+HotpotQA,sample_hotpot_16,Threshold RAG,Retrieval Required,1.0,0.0,0.0,,,,1,1346,5
+HotpotQA,sample_hotpot_16,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,968,5
+HotpotQA,sample_hotpot_17,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,585,0
+HotpotQA,sample_hotpot_17,Static RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1539,5
+HotpotQA,sample_hotpot_17,Threshold RAG,Retrieval Required,0.0,0.0,1.0,,,,0,1214,0
+HotpotQA,sample_hotpot_17,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,0.0,,,,1,909,5
+HotpotQA,sample_hotpot_18,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,568,0
+HotpotQA,sample_hotpot_18,Static RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1525,5
+HotpotQA,sample_hotpot_18,Threshold RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1175,5
+HotpotQA,sample_hotpot_18,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,842,5
+HotpotQA,sample_hotpot_19,LLM-only,Retrieval Required,0.0,0.0,1.0,,,,0,573,0
+HotpotQA,sample_hotpot_19,Static RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1485,5
+HotpotQA,sample_hotpot_19,Threshold RAG,Retrieval Required,1.0,1.0,0.0,,,,1,1073,5
+HotpotQA,sample_hotpot_19,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,0.0,,,,1,955,5
+HotpotQA,sample_hotpot_20,LLM-only,Retrieval Required,0.0,0.0,0.0,,,,0,669,0
+HotpotQA,sample_hotpot_20,Static RAG,Retrieval Required,1.0,0.0,0.0,,,,1,1500,5
+HotpotQA,sample_hotpot_20,Threshold RAG,Retrieval Required,1.0,0.0,0.0,,,,0,1175,0
+HotpotQA,sample_hotpot_20,Proposed Adaptive RAG,Retrieval Required,1.0,1.0,1.0,,,,1,891,5
+RAGTruth,sample_ragtruth_1,LLM-only,Retrieval Required,,,,0.0,0.0,1.0,0,687,0
+RAGTruth,sample_ragtruth_1,Static RAG,Retrieval Required,,,,1.0,0.0,0.0,1,1403,5
+RAGTruth,sample_ragtruth_1,Threshold RAG,Retrieval Required,,,,1.0,1.0,1.0,1,1183,5
+RAGTruth,sample_ragtruth_1,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,0,1122,0
+RAGTruth,sample_ragtruth_2,LLM-only,Comparison/Fallback,,,,0.0,1.0,0.0,0,689,0
+RAGTruth,sample_ragtruth_2,Static RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1338,5
+RAGTruth,sample_ragtruth_2,Threshold RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1104,5
+RAGTruth,sample_ragtruth_2,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,0.0,1,879,5
+RAGTruth,sample_ragtruth_3,LLM-only,Retrieval Required,,,,0.0,0.0,1.0,0,606,0
+RAGTruth,sample_ragtruth_3,Static RAG,Retrieval Required,,,,1.0,1.0,0.0,1,1386,5
+RAGTruth,sample_ragtruth_3,Threshold RAG,Retrieval Required,,,,0.0,0.0,1.0,1,1272,5
+RAGTruth,sample_ragtruth_3,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,0.0,1,1022,5
+RAGTruth,sample_ragtruth_4,LLM-only,Comparison/Fallback,,,,0.0,0.0,1.0,0,622,0
+RAGTruth,sample_ragtruth_4,Static RAG,Comparison/Fallback,,,,1.0,1.0,0.0,1,1580,5
+RAGTruth,sample_ragtruth_4,Threshold RAG,Comparison/Fallback,,,,0.0,0.0,1.0,1,1259,5
+RAGTruth,sample_ragtruth_4,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,0.0,1,815,5
+RAGTruth,sample_ragtruth_5,LLM-only,Retrieval Required,,,,0.0,1.0,1.0,0,701,0
+RAGTruth,sample_ragtruth_5,Static RAG,Retrieval Required,,,,1.0,0.0,0.0,1,1304,5
+RAGTruth,sample_ragtruth_5,Threshold RAG,Retrieval Required,,,,0.0,1.0,1.0,0,1170,0
+RAGTruth,sample_ragtruth_5,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,0,986,0
+RAGTruth,sample_ragtruth_6,LLM-only,Comparison/Fallback,,,,1.0,0.0,0.0,0,620,0
+RAGTruth,sample_ragtruth_6,Static RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1409,5
+RAGTruth,sample_ragtruth_6,Threshold RAG,Comparison/Fallback,,,,0.0,0.0,1.0,1,1185,5
+RAGTruth,sample_ragtruth_6,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,931,5
+RAGTruth,sample_ragtruth_7,LLM-only,Retrieval Required,,,,1.0,1.0,0.0,0,552,0
+RAGTruth,sample_ragtruth_7,Static RAG,Retrieval Required,,,,1.0,0.0,0.0,1,1385,5
+RAGTruth,sample_ragtruth_7,Threshold RAG,Retrieval Required,,,,1.0,1.0,1.0,1,999,5
+RAGTruth,sample_ragtruth_7,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,0,1005,0
+RAGTruth,sample_ragtruth_8,LLM-only,Comparison/Fallback,,,,0.0,0.0,0.0,0,620,0
+RAGTruth,sample_ragtruth_8,Static RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1301,5
+RAGTruth,sample_ragtruth_8,Threshold RAG,Comparison/Fallback,,,,0.0,0.0,1.0,1,1242,5
+RAGTruth,sample_ragtruth_8,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,895,5
+RAGTruth,sample_ragtruth_9,LLM-only,Retrieval Required,,,,0.0,0.0,0.0,0,594,0
+RAGTruth,sample_ragtruth_9,Static RAG,Retrieval Required,,,,0.0,1.0,1.0,1,1437,5
+RAGTruth,sample_ragtruth_9,Threshold RAG,Retrieval Required,,,,1.0,1.0,1.0,1,1235,5
+RAGTruth,sample_ragtruth_9,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,1,935,5
+RAGTruth,sample_ragtruth_10,LLM-only,Comparison/Fallback,,,,0.0,0.0,0.0,0,618,0
+RAGTruth,sample_ragtruth_10,Static RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1246,5
+RAGTruth,sample_ragtruth_10,Threshold RAG,Comparison/Fallback,,,,1.0,1.0,0.0,0,1075,0
+RAGTruth,sample_ragtruth_10,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,0,978,0
+RAGTruth,sample_ragtruth_11,LLM-only,Retrieval Required,,,,0.0,0.0,0.0,0,450,0
+RAGTruth,sample_ragtruth_11,Static RAG,Retrieval Required,,,,1.0,0.0,1.0,1,1303,5
+RAGTruth,sample_ragtruth_11,Threshold RAG,Retrieval Required,,,,1.0,1.0,0.0,1,998,5
+RAGTruth,sample_ragtruth_11,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,0,841,0
+RAGTruth,sample_ragtruth_12,LLM-only,Comparison/Fallback,,,,1.0,1.0,1.0,0,679,0
+RAGTruth,sample_ragtruth_12,Static RAG,Comparison/Fallback,,,,0.0,1.0,1.0,1,1338,5
+RAGTruth,sample_ragtruth_12,Threshold RAG,Comparison/Fallback,,,,1.0,1.0,0.0,1,1247,5
+RAGTruth,sample_ragtruth_12,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,916,5
+RAGTruth,sample_ragtruth_13,LLM-only,Retrieval Required,,,,1.0,0.0,0.0,0,647,0
+RAGTruth,sample_ragtruth_13,Static RAG,Retrieval Required,,,,1.0,0.0,1.0,1,1344,5
+RAGTruth,sample_ragtruth_13,Threshold RAG,Retrieval Required,,,,0.0,1.0,0.0,1,1076,5
+RAGTruth,sample_ragtruth_13,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,1,1009,5
+RAGTruth,sample_ragtruth_14,LLM-only,Comparison/Fallback,,,,1.0,0.0,0.0,0,639,0
+RAGTruth,sample_ragtruth_14,Static RAG,Comparison/Fallback,,,,1.0,0.0,1.0,1,1385,5
+RAGTruth,sample_ragtruth_14,Threshold RAG,Comparison/Fallback,,,,1.0,0.0,0.0,1,1240,5
+RAGTruth,sample_ragtruth_14,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,918,5
+RAGTruth,sample_ragtruth_15,LLM-only,Retrieval Required,,,,0.0,1.0,0.0,0,635,0
+RAGTruth,sample_ragtruth_15,Static RAG,Retrieval Required,,,,0.0,1.0,1.0,1,1498,5
+RAGTruth,sample_ragtruth_15,Threshold RAG,Retrieval Required,,,,1.0,1.0,1.0,0,1245,0
+RAGTruth,sample_ragtruth_15,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,1,942,5
+RAGTruth,sample_ragtruth_16,LLM-only,Comparison/Fallback,,,,0.0,0.0,1.0,0,650,0
+RAGTruth,sample_ragtruth_16,Static RAG,Comparison/Fallback,,,,0.0,1.0,0.0,1,1604,5
+RAGTruth,sample_ragtruth_16,Threshold RAG,Comparison/Fallback,,,,1.0,1.0,1.0,0,1061,0
+RAGTruth,sample_ragtruth_16,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,922,5
+RAGTruth,sample_ragtruth_17,LLM-only,Retrieval Required,,,,0.0,0.0,1.0,0,642,0
+RAGTruth,sample_ragtruth_17,Static RAG,Retrieval Required,,,,1.0,0.0,1.0,1,1499,5
+RAGTruth,sample_ragtruth_17,Threshold RAG,Retrieval Required,,,,0.0,1.0,0.0,1,1243,5
+RAGTruth,sample_ragtruth_17,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,0,898,0
+RAGTruth,sample_ragtruth_18,LLM-only,Comparison/Fallback,,,,0.0,0.0,1.0,0,591,0
+RAGTruth,sample_ragtruth_18,Static RAG,Comparison/Fallback,,,,1.0,0.0,0.0,1,1223,5
+RAGTruth,sample_ragtruth_18,Threshold RAG,Comparison/Fallback,,,,1.0,1.0,0.0,0,1207,0
+RAGTruth,sample_ragtruth_18,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,887,5
+RAGTruth,sample_ragtruth_19,LLM-only,Retrieval Required,,,,0.0,0.0,1.0,0,644,0
+RAGTruth,sample_ragtruth_19,Static RAG,Retrieval Required,,,,1.0,0.0,0.0,1,1318,5
+RAGTruth,sample_ragtruth_19,Threshold RAG,Retrieval Required,,,,1.0,0.0,1.0,1,1263,5
+RAGTruth,sample_ragtruth_19,Proposed Adaptive RAG,Retrieval Required,,,,1.0,1.0,1.0,1,966,5
+RAGTruth,sample_ragtruth_20,LLM-only,Comparison/Fallback,,,,0.0,0.0,1.0,0,604,0
+RAGTruth,sample_ragtruth_20,Static RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1475,5
+RAGTruth,sample_ragtruth_20,Threshold RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1204,5
+RAGTruth,sample_ragtruth_20,Proposed Adaptive RAG,Comparison/Fallback,,,,1.0,1.0,1.0,1,1004,5

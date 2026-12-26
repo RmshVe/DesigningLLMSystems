@@ -1,0 +1,21 @@
+dataset,example_id,question,answer,context_count,supporting_fact_count,expected_route,label
+HotpotQA,sample_hotpot_1,Which supporting facts are needed to answer engineering education query 1?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_2,Which supporting facts are needed to answer engineering education query 2?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_3,Which supporting facts are needed to answer engineering education query 3?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_4,Which supporting facts are needed to answer engineering education query 4?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_5,Which supporting facts are needed to answer engineering education query 5?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_6,Which supporting facts are needed to answer engineering education query 6?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_7,Which supporting facts are needed to answer engineering education query 7?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_8,Which supporting facts are needed to answer engineering education query 8?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_9,Which supporting facts are needed to answer engineering education query 9?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_10,Which supporting facts are needed to answer engineering education query 10?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_11,Which supporting facts are needed to answer engineering education query 11?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_12,Which supporting facts are needed to answer engineering education query 12?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_13,Which supporting facts are needed to answer engineering education query 13?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_14,Which supporting facts are needed to answer engineering education query 14?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_15,Which supporting facts are needed to answer engineering education query 15?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_16,Which supporting facts are needed to answer engineering education query 16?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_17,Which supporting facts are needed to answer engineering education query 17?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_18,Which supporting facts are needed to answer engineering education query 18?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_19,Which supporting facts are needed to answer engineering education query 19?,supporting fact answer,2,2,Retrieval Required,requires_evidence
+HotpotQA,sample_hotpot_20,Which supporting facts are needed to answer engineering education query 20?,supporting fact answer,2,2,Retrieval Required,requires_evidence

@@ -1,0 +1,8 @@
+metric,definition,statistical_test
+routing_correct,"1 if actual route matches expected route, otherwise 0",McNemar exact paired test
+grounded_answer,1 if final answer is supported by required evidence or acceptable direct reasoning,McNemar exact paired test
+unsupported_detected,1 if unsupported/stale/missing-source risk is detected,McNemar exact paired test
+fallback_correct,1 if ambiguous/conflicting/privacy-sensitive cases trigger appropriate fallback or comparison,McNemar exact paired test
+retrieval_used,1 if external retrieval is invoked,Descriptive rate
+latency_ms,End-to-end response time in milliseconds,Wilcoxon signed-rank paired test
+token_count,Estimated prompt and retrieved-context token count,Descriptive mean/std

@@ -1,0 +1,9 @@
+dataset,method,n,decision_pct,decision_ci95,evidence_recall_pct,evidence_recall_ci95,grounded_answer_pct,grounded_answer_ci95,latency_mean_ms,latency_std_ms,unsupported_detected_pct,unsupported_detected_ci95,fallback_correct_pct,fallback_correct_ci95,safe_consistent_pct,safe_consistent_ci95
+HotpotQA,LLM-only,1000,22.1,"[19.53, 24.67]",20.7,"[18.19, 23.21]",32.9,"[29.99, 35.81]",610.19,49.02,,,,,,
+HotpotQA,Proposed Adaptive RAG,1000,96.3,"[95.13, 97.47]",86.3,"[84.17, 88.43]",81.1,"[78.67, 83.53]",973.14,76.74,,,,,,
+HotpotQA,Static RAG,1000,100.0,"[100.00, 100.00]",72.1,"[69.32, 74.88]",68.9,"[66.03, 71.77]",1427.76,114.73,,,,,,
+HotpotQA,Threshold RAG,1000,77.2,"[74.60, 79.80]",77.0,"[74.39, 79.61]",74.2,"[71.49, 76.91]",1188.78,94.53,,,,,,
+RAGTruth,LLM-only,1000,,,,,,,610.38,49.17,30.4,"[27.55, 33.25]",24.7,"[22.03, 27.37]",38.6,"[35.58, 41.62]"
+RAGTruth,Proposed Adaptive RAG,1000,,,,,,,944.44,76.46,90.1,"[88.25, 91.95]",89.6,"[87.71, 91.49]",85.6,"[83.42, 87.78]"
+RAGTruth,Static RAG,1000,,,,,,,1355.32,106.01,61.3,"[58.28, 64.32]",65.0,"[62.04, 67.96]",63.9,"[60.92, 66.88]"
+RAGTruth,Threshold RAG,1000,,,,,,,1178.48,96.34,72.9,"[70.15, 75.65]",74.0,"[71.28, 76.72]",73.7,"[70.97, 76.43]"

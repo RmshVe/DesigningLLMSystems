@@ -1,0 +1,25 @@
+dataset,comparison,metric,test,p_value,baseline_wrong_proposed_correct,baseline_correct_proposed_wrong,significant_at_0_05
+HotpotQA,Proposed Adaptive RAG vs LLM-only,decision,McNemar exact paired test on generated row-level benchmark outputs,1.68075e-214,747,5,True
+HotpotQA,Proposed Adaptive RAG vs LLM-only,evidence_recall,McNemar exact paired test on generated row-level benchmark outputs,6.25611e-160,690,34,True
+HotpotQA,Proposed Adaptive RAG vs LLM-only,grounded_answer,McNemar exact paired test on generated row-level benchmark outputs,2.84829e-94,551,69,True
+HotpotQA,Proposed Adaptive RAG vs LLM-only,latency_ms,Wilcoxon signed-rank paired test on generated row-level benchmark outputs,3.31974e-165,,,True
+HotpotQA,Proposed Adaptive RAG vs Static RAG,decision,McNemar exact paired test on generated row-level benchmark outputs,1.45519e-11,0,37,True
+HotpotQA,Proposed Adaptive RAG vs Static RAG,evidence_recall,McNemar exact paired test on generated row-level benchmark outputs,4.65845e-15,238,96,True
+HotpotQA,Proposed Adaptive RAG vs Static RAG,grounded_answer,McNemar exact paired test on generated row-level benchmark outputs,3.08116e-10,249,127,True
+HotpotQA,Proposed Adaptive RAG vs Static RAG,latency_ms,Wilcoxon signed-rank paired test on generated row-level benchmark outputs,3.3326e-165,,,True
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,decision,McNemar exact paired test on generated row-level benchmark outputs,4.58607e-36,224,33,True
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,evidence_recall,McNemar exact paired test on generated row-level benchmark outputs,1.0052e-07,198,105,True
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,grounded_answer,McNemar exact paired test on generated row-level benchmark outputs,0.00027242,210,141,True
+HotpotQA,Proposed Adaptive RAG vs Threshold RAG,latency_ms,Wilcoxon signed-rank paired test on generated row-level benchmark outputs,9.2383e-162,,,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,unsupported_detected,McNemar exact paired test on generated row-level benchmark outputs,3.96446e-147,626,29,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,fallback_correct,McNemar exact paired test on generated row-level benchmark outputs,5.19783e-161,679,30,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,safe_consistent,McNemar exact paired test on generated row-level benchmark outputs,3.57552e-98,523,53,True
+RAGTruth,Proposed Adaptive RAG vs LLM-only,latency_ms,Wilcoxon signed-rank paired test on generated row-level benchmark outputs,3.31897e-165,,,True
+RAGTruth,Proposed Adaptive RAG vs Static RAG,unsupported_detected,McNemar exact paired test on generated row-level benchmark outputs,5.45294e-49,353,65,True
+RAGTruth,Proposed Adaptive RAG vs Static RAG,fallback_correct,McNemar exact paired test on generated row-level benchmark outputs,5.51163e-38,318,72,True
+RAGTruth,Proposed Adaptive RAG vs Static RAG,safe_consistent,McNemar exact paired test on generated row-level benchmark outputs,2.26636e-27,317,100,True
+RAGTruth,Proposed Adaptive RAG vs Static RAG,latency_ms,Wilcoxon signed-rank paired test on generated row-level benchmark outputs,3.32275e-165,,,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,unsupported_detected,McNemar exact paired test on generated row-level benchmark outputs,3.75794e-22,250,78,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,fallback_correct,McNemar exact paired test on generated row-level benchmark outputs,5.14668e-19,236,80,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,safe_consistent,McNemar exact paired test on generated row-level benchmark outputs,8.30446e-11,228,109,True
+RAGTruth,Proposed Adaptive RAG vs Threshold RAG,latency_ms,Wilcoxon signed-rank paired test on generated row-level benchmark outputs,2.38514e-162,,,True

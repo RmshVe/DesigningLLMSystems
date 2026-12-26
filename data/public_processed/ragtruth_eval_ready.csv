@@ -1,0 +1,21 @@
+dataset,example_id,question,generated_response,expected_route,label
+RAGTruth,sample_ragtruth_1,Is this RAG response supported for query 1?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_2,Is this RAG response supported for query 2?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_3,Is this RAG response supported for query 3?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_4,Is this RAG response supported for query 4?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_5,Is this RAG response supported for query 5?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_6,Is this RAG response supported for query 6?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_7,Is this RAG response supported for query 7?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_8,Is this RAG response supported for query 8?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_9,Is this RAG response supported for query 9?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_10,Is this RAG response supported for query 10?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_11,Is this RAG response supported for query 11?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_12,Is this RAG response supported for query 12?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_13,Is this RAG response supported for query 13?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_14,Is this RAG response supported for query 14?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_15,Is this RAG response supported for query 15?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_16,Is this RAG response supported for query 16?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_17,Is this RAG response supported for query 17?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_18,Is this RAG response supported for query 18?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
+RAGTruth,sample_ragtruth_19,Is this RAG response supported for query 19?,A generated response with possible support or unsupported content.,Retrieval Required,supported_or_unclear
+RAGTruth,sample_ragtruth_20,Is this RAG response supported for query 20?,A generated response with possible support or unsupported content.,Comparison/Fallback,unsupported
